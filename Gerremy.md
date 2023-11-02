@@ -30,10 +30,12 @@
 
 - Somehow deleted all of my code. Now in the process of trying to recover it, or rewrite it I guess.
 
-### 11.02.2023
+### 11.03.2023
 
 - Completed Login view which entailed:
   - Created a scrollable navigation container
   - Created picker for Log In and Create Account 'pages'
   - Picked my own 'Create Account' symbol with its own rendering style
   - Created text fields to enter emails and passwords
+- Connected application to Firebase to authenticate users
+- Successfully integrated Firebase authentication
