@@ -39,3 +39,8 @@
   - Created text fields to enter emails and passwords
 - Connected application to Firebase to authenticate users
 - Successfully integrated Firebase authentication
+
+### 11.10.2023
+
+- Implemented Firestore as a way to store users' chat messages
+- Right now, working through some errors regarding what I think are the writing permissions for the database needed to actually input user data, as right now I am unable to make these writes.
