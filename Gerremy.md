@@ -44,3 +44,9 @@
 
 - Implemented Firestore as a way to store users' chat messages
 - Right now, working through some errors regarding what I think are the writing permissions for the database needed to actually input user data, as right now I am unable to make these writes.
+
+### 11.17.2023
+
+- Was able to correct the writing permissions needed to store user info in the database, however the error still persisted
+- Identified the main error prohibiting me from storing user data, which I believe was the mode in which my selected database is in
+- Really wish I could just delete the database but I guess we can't all get what we want, so I need to figure out how to delete the database I currently have and make a new one in the correct mode
